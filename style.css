@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  background-color: #f0f8f7;
+  color: #17302e;
+  text-align: center;
+}
+
+h1 {
+  color: teal;
+}
+nav a {
+  margin: 0 12px;
+  color: teal;
+  text-decoration: none;
+  font-weight: bold;
+}
+.card {
+  background-color: white;
+  border: 2px solid teal;
+  border-radius: 10px;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 10px;
+}
+input, textarea {
+  width: 300px;
+  padding: 10px;
+  margin: 8px;
+}
+
+button {
+  background-color: teal;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+}
